@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\LibraryCatalog.Form1.resources
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.Properties.Resources.resources
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\bin\Debug\Librarycatalog2.exe.config
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\bin\Debug\Librarycatalog2.exe
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\bin\Debug\Librarycatalog2.pdb
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.exe
+C:\Users\user\source\repos\Librarycatalog2\Librarycatalog2\obj\Debug\Librarycatalog2.pdb
